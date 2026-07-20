@@ -3,15 +3,10 @@ import type { Category } from "#shared/types/project";
 import { categoryFilters, projects } from "~/data/projects";
 import { site } from "~/data/site";
 
-useHead({
+useSeo({
   title: `Projects — ${site.name}`,
-  meta: [
-    {
-      name: "description",
-      content:
-        "Selected work across broadcast graphics, realtime web platforms and interactive installations.",
-    },
-  ],
+  description:
+    "Selected work across broadcast graphics, realtime web platforms and interactive installations.",
 });
 
 /**

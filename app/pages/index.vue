@@ -2,9 +2,10 @@
 import { featuredProjects } from "~/data/projects";
 import { site } from "~/data/site";
 
-useHead({
+useSeo({
   title: `${site.name} — ${site.role}`,
-  meta: [{ name: "description", content: site.tagline }],
+  description:
+    "Frontend developer building realtime broadcast graphics and production web applications for live esports events.",
 });
 </script>
 
@@ -73,6 +74,27 @@ useHead({
         when the feed drops, the request retries, or the data arrives malformed
         halfway through a show.
       </p>
+    </BaseSection>
+
+    <BaseSection eyebrow="Worked directly with" class="py-16">
+      <ul class="border-hairline grid grid-cols-2 border-t border-l sm:grid-cols-3">
+        <li
+          v-for="brand in site.brands"
+          :key="brand.name"
+          class="border-hairline flex items-center justify-center border-r border-b p-8 sm:p-12"
+        >
+          <!-- Height is fixed inline and width is auto, so the cell height is
+               deterministic and nothing shifts as the logos load. -->
+          <img
+            :src="brand.logo"
+            :alt="brand.name"
+            :style="{ height: `${brand.height}px` }"
+            loading="lazy"
+            decoding="async"
+            class="w-auto max-w-[80%] object-contain opacity-60 grayscale transition duration-300 hover:opacity-100 hover:grayscale-0"
+          />
+        </li>
+      </ul>
     </BaseSection>
 
     <BaseSection eyebrow="Selected work" class="py-16">

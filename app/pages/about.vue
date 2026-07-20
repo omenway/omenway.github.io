@@ -2,15 +2,10 @@
 import { site } from "~/data/site";
 import { workHistory } from "~/data/work-history";
 
-useHead({
+useSeo({
   title: `About — ${site.name}`,
-  meta: [
-    {
-      name: "description",
-      content:
-        "Frontend developer with a background in live esports broadcast production.",
-    },
-  ],
+  description:
+    "Frontend developer with a background in live esports broadcast production, now building the software he used to operate.",
 });
 
 const fullEntries = workHistory.filter((entry) => !entry.compact);

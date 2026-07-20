@@ -8,7 +8,7 @@ to GitHub Pages at the repository root URL.
 ```bash
 npm install
 npm run dev        # dev server on http://localhost:3000
-npm run generate   # static build into .output/public
+npm run generate   # static build into .output/public (runs fix-404 afterwards)
 npm run preview    # serve the static build
 npm run typecheck  # vue-tsc
 node scripts/build-images.mjs   # rebuild public/images from raw/
@@ -16,23 +16,21 @@ node scripts/build-images.mjs   # rebuild public/images from raw/
 
 ## Images
 
-Source images live in `raw/` (git-ignored). `scripts/build-images.mjs` converts them
-to WebP at the dimensions declared in `app/data/projects.ts`, and generates a
-labelled grey placeholder for anything not yet supplied.
+Source images live in `raw/` (git-ignored). `node scripts/build-images.mjs` builds
+three things into `public/`:
 
-**Placeholders currently in place — drop the real file into `raw/` and re-run the
-script:**
+- **Photography** — resized to the dimensions declared in `app/data/projects.ts`,
+  capped at 1200px wide (roughly 2x the largest size any of them is displayed at).
+  A labelled grey placeholder is generated for any source that is missing.
+- **Brand logos** — trimmed of transparent padding, resized on height only so each
+  keeps its natural aspect ratio. Display height is set per logo in
+  `app/data/site.ts`.
+- **`public/og.png`** — the 1200x630 social preview card.
 
-| Expected file | Used for |
-|---|---|
-| `raw/valorant-hud.png` | Valorant HUD project image |
-| `raw/lol-hud.png` | League of Legends HUD project image |
-| `raw/ess.png` | ESS stage photograph |
-| `raw/portrait.png` | Home page hero portrait |
-| `raw/about.png` | About page photograph |
+Accepted source extensions: `.png`, `.jpg`, `.jpeg`, `.webp`. Re-run the script
+after adding or replacing a file, then commit `public/images/` and `public/og.png`.
 
-`.jpg`, `.jpeg` and `.webp` are also accepted. Re-run
-`node scripts/build-images.mjs` after adding files, then commit `public/images/`.
+All sources are currently present — no placeholders in the build.
 
 ## Content
 
@@ -48,6 +46,10 @@ Pushing to `main` triggers `.github/workflows/deploy.yml`, which runs
 `npm run generate` and publishes `.output/public` to GitHub Pages.
 
 First-time setup: repository **Settings → Pages → Source → GitHub Actions**.
+
+`npm run generate` triggers `scripts/fix-404.mjs`, which replaces Nuxt's empty
+`404.html` SPA fallback with the prerendered error page. GitHub Pages serves that
+file for every unmatched URL, so without it a mistyped link renders a blank page.
 
 The repository must be named `omenway.github.io` for the site to serve from the
 domain root. If it is renamed, set `app.baseURL` in `nuxt.config.ts` to

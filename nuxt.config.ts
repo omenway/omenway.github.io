@@ -22,7 +22,12 @@ export default defineNuxtConfig({
     nitro: {
         prerender: {
             crawlLinks: true,
-            routes: ["/"],
+            // "/404" renders app/error.vue to .output/public/404/index.html.
+            // It cannot be prerendered directly to "/404.html": Nuxt writes its
+            // own empty SPA fallback over that filename at the end of the build.
+            // scripts/fix-404.mjs copies the real page into place afterwards.
+            routes: ["/", "/404"],
+            failOnError: false,
         },
     },
 });

@@ -1,14 +1,9 @@
 <script setup lang="ts">
 import { site } from "~/data/site";
 
-useHead({
+useSeo({
   title: `Contact — ${site.name}`,
-  meta: [
-    {
-      name: "description",
-      content: `Get in touch with ${site.fullName} — ${site.email}`,
-    },
-  ],
+  description: `Get in touch with ${site.fullName} — open to frontend roles and realtime graphics work.`,
 });
 
 const channels = [

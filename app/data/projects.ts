@@ -31,8 +31,8 @@ export const projects: Project[] = [
         link: { href: "https://fwzesports.com/", label: "Visit site" },
         image: {
             src: "/images/projects/fwzesports.webp",
-            width: 1440,
-            height: 900,
+            width: 1200,
+            height: 750,
             alt: "FWZ Esports Platform homepage showing the ESS event hero, prize pool and ticket countdown",
         },
         featured: true,
@@ -63,8 +63,8 @@ export const projects: Project[] = [
         },
         image: {
             src: "/images/projects/valorant-hud.webp",
-            width: 1920,
-            height: 1080,
+            width: 1200,
+            height: 675,
             alt: "Valorant broadcast overlay showing round score, both team rosters with economy and weapons, and the minimap during a live match",
         },
         featured: true,
@@ -95,8 +95,8 @@ export const projects: Project[] = [
         },
         image: {
             src: "/images/projects/lol-hud.webp",
-            width: 1920,
-            height: 1080,
+            width: 1200,
+            height: 675,
             alt: "League of Legends broadcast overlay showing both team compositions with item builds, gold and KDA, plus objective timers",
         },
         featured: true,
@@ -154,8 +154,8 @@ export const projects: Project[] = [
         },
         image: {
             src: "/images/projects/ess.webp",
-            width: 2000,
-            height: 1333,
+            width: 1200,
+            height: 800,
             alt: "Esports Summit main stage with the League of Legends broadcast HUD on the arena screen above a live crowd",
         },
         featured: false,
