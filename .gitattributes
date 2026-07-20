@@ -1,0 +1,12 @@
+# Normalise to LF in the repo regardless of platform. Without this, Windows
+# checkouts rewrite line endings to CRLF, which contradicts .prettierrc
+# (endOfLine: "lf") and shows up as whole-file diffs on other machines.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+*.ico binary
