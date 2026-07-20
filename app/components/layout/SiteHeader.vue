@@ -11,7 +11,7 @@ import { site } from "~/data/site";
     >
       <NuxtLink
         to="/"
-        class="font-display text-txt-primary text-base font-semibold tracking-tight"
+        class="font-display text-txt-primary shrink-0 text-sm font-semibold tracking-tight whitespace-nowrap sm:text-base"
       >
         {{ site.name }}
       </NuxtLink>
