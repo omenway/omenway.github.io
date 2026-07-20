@@ -22,25 +22,19 @@ const channels = [
         Get in touch
       </h1>
       <p class="text-txt-secondary mt-5 max-w-xl text-lg leading-relaxed">
-        Open to frontend roles and to talking about realtime graphics, broadcast
-        tooling, or anything that has to survive a live audience.
+        Open to frontend roles and to talking about realtime graphics, broadcast tooling, or
+        anything front-end !
       </p>
 
       <ul class="mt-12 flex flex-col">
-        <li
-          v-for="channel in channels"
-          :key="channel.label"
-          class="border-hairline border-t"
-        >
+        <li v-for="channel in channels" :key="channel.label" class="border-hairline border-t">
           <a
             :href="channel.href"
             :target="channel.label === 'Email' ? undefined : '_blank'"
             :rel="channel.label === 'Email' ? undefined : 'noopener noreferrer'"
             class="group flex items-baseline justify-between gap-6 py-6 transition-colors"
           >
-            <span
-              class="text-txt-muted font-mono text-xs tracking-[0.14em] uppercase"
-            >
+            <span class="text-txt-muted font-mono text-xs tracking-[0.14em] uppercase">
               {{ channel.label }}
             </span>
             <span

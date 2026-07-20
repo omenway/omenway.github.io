@@ -53,8 +53,8 @@ useSeo({
         <img
           src="/images/portrait.webp"
           alt="Marwan Shbeeb at a live production desk, working across multiple broadcast monitors"
-          width="2000"
-          height="1333"
+          width="1200"
+          height="800"
           fetchpriority="high"
           class="h-full w-full object-cover"
         />

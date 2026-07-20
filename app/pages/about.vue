@@ -18,33 +18,36 @@ const compactEntries = workHistory.filter((entry) => entry.compact);
       <h1
         class="font-display max-w-3xl text-4xl leading-[1.1] font-semibold tracking-tight sm:text-5xl"
       >
-        I came to frontend through live production, and it shows in how I build.
+        I front-end stuff, went from live-production to real-time graphics cuz....why not?.
       </h1>
 
       <div class="mt-10 grid gap-12 lg:grid-cols-2 lg:gap-16">
         <div class="text-txt-secondary flex flex-col gap-5 leading-relaxed">
           <p>
-            I started at FWZ on the production side — first as an observer, then
-            as Screen Director, calling what the audience sees during live
-            esports broadcasts. That meant a year of watching software fail in
-            the least forgiving environment there is: in front of a crowd, with
-            no way to roll back.
+            I started at FWZ on the production side, first as an observer, then as Screen Director,
+            calling what the audience sees during live esports broadcasts. That meant a year of
+            watching software fail in the least forgiving environment there is: in front of a crowd,
+            with no way to roll back.
           </p>
           <p>
-            I now build that software. Realtime HUDs and broadcast overlays that
-            render live game state on stage screens, and production web
-            applications — ticketing, refunds, prize redemption — that have to
-            work on the single day thousands of people use them.
+            I now build that software. Realtime HUDs and broadcast overlays that render live game
+            state on stage screens, and production web applications (with a little bit of broadcast
+            hardware APIs) that have to work on the single day thousands of people use them.
           </p>
           <p>
-            The through-line is failure modes. Having operated the systems before
-            writing them, I tend to reach for the question most people leave
-            until code review: what does this do when the feed drops, the request
-            retries, or the payload arrives half-formed?
+            The through-line is failure modes. Having operated the systems before writing them, I
+            tend to reach for the question most people leave until code review: what does this do
+            when the feed drops, the request retries, or the payload arrives half-formed? Trust me,
+            it happens. ALOT. more than you think.
           </p>
           <p>
-            I hold a BSc in Computer Science from the Faculty of Computers and
-            Artificial Intelligence, Cairo University.
+            I hold a BSc in Computer Science from the Faculty of Computers and Artificial
+            Intelligence, Cairo University.
+          </p>
+          <p>
+            I'm a huge gaming geek, esports enthusiast, and a lifelong fan of interactive
+            experiences, i also have a soft spot for GPU Programming and real-time graphics, and I
+            love to explore the intersection of art and technology in my work.
           </p>
         </div>
 
@@ -52,8 +55,8 @@ const compactEntries = workHistory.filter((entry) => entry.compact);
           <img
             src="/images/about.webp"
             alt="Live broadcast control position at a Red Bull Home Ground event, facing the arena and monitor wall"
-            width="2000"
-            height="1333"
+            width="1200"
+            height="800"
             loading="lazy"
             decoding="async"
             class="h-full w-full object-cover"
