@@ -1,0 +1,13 @@
+{
+  "printWidth": 100,
+  "tabWidth": 4,
+  "semi": true,
+  "singleQuote": false,
+  "endOfLine": "lf",
+  "overrides": [
+    {
+      "files": ["*.vue", "*.html", "*.yml", "*.yaml", "*.md", "*.json"],
+      "options": { "tabWidth": 2 }
+    }
+  ]
+}
