@@ -8,3 +8,6 @@ raw
 .DS_Store
 *.log
 .gstack/
+
+# Working documents — spec, plan and learnings stay local, never published.
+docs/
