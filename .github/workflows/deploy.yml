@@ -29,10 +29,13 @@ jobs:
           node-version: 22
           cache: npm
 
-      # `npm ci` installs exactly what package-lock.json pins. `npm install` can
-      # silently resolve newer versions, which means the deployed site is built
-      # from different code than the one tested locally.
-      - run: npm ci
+      # `npm install`, not `npm ci`, on purpose. The lockfile is generated on
+      # Windows, where sharp's Linux-only and WASM optional dependencies are not
+      # recorded; `npm ci` on the Linux runner then rejects the lockfile as out
+      # of sync. sharp is only used locally to build images (already committed to
+      # public/images/), so exact-pin reproducibility buys nothing here, and a
+      # re-resolve against package.json is the reliable cross-platform choice.
+      - run: npm install --no-audit --no-fund
 
       - run: npm run generate
 
