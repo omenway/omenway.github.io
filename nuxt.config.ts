@@ -16,6 +16,17 @@ export default defineNuxtConfig({
         head: {
             htmlAttrs: { lang: "en" },
             link: [{ rel: "icon", type: "image/svg+xml", href: "/favicon.svg" }],
+            // Runs synchronously in <head> before first paint, so the correct
+            // theme is applied before anything renders — no flash of light mode
+            // for a returning dark-mode visitor. The site is statically
+            // generated with no knowledge of the visitor, so this has to happen
+            // on the client, and it has to happen before the body paints.
+            script: [
+                {
+                    innerHTML:
+                        "(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();",
+                },
+            ],
         },
     },
 

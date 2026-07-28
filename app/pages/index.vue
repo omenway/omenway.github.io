@@ -78,14 +78,18 @@ useSeo({
           class="border-hairline flex items-center justify-center border-r border-b p-8 sm:p-12"
         >
           <!-- Height is fixed inline and width is auto, so the cell height is
-               deterministic and nothing shifts as the logos load. -->
+               deterministic and nothing shifts as the logos load.
+               In dark mode the logos are inverted (Samsung and Riot are near-
+               black marks that would vanish otherwise) and stay monochrome —
+               the light-mode hover-to-colour is dropped because a black wordmark
+               shown in "true colour" is invisible on a dark background. -->
           <img
             :src="brand.logo"
             :alt="brand.name"
             :style="{ height: `${brand.height}px` }"
             loading="lazy"
             decoding="async"
-            class="w-auto max-w-[80%] object-contain opacity-60 grayscale transition duration-300 hover:opacity-100 hover:grayscale-0"
+            class="w-auto max-w-[80%] object-contain opacity-60 grayscale transition duration-300 hover:opacity-100 hover:grayscale-0 dark:invert dark:hover:grayscale"
           />
         </li>
       </ul>

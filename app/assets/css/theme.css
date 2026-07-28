@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+/* Drive the `dark:` variant off an explicit attribute, not the OS setting. A
+   no-flash inline script (see nuxt.config.ts) resolves stored choice → system
+   preference → light and stamps data-theme on <html> before first paint, so the
+   toggle and the utilities agree. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
 @theme {
   --color-page: #f7f5f2;
   --color-surface: #ffffff;
@@ -19,12 +25,41 @@
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
 }
 
+/* Dark palette. Warm charcoal, not pure black, to keep the site's warm-neutral
+   character. Accent is brightened from #c2410c to #ff6a3d so it holds contrast
+   against the dark surface. These override the @theme defaults at a more
+   specific selector, so every colour utility follows the toggle. */
+:root[data-theme="dark"] {
+  --color-page: #14110f;
+  --color-surface: #1d1916;
+  --color-txt-primary: #f4f1ec;
+  --color-txt-secondary: #b3a89c;
+  --color-txt-muted: #857b6f;
+
+  --color-accent: #ff6a3d;
+  --color-accent-soft: #2a1710;
+
+  --color-hairline: rgba(255, 255, 255, 0.1);
+  --color-hairline-strong: rgba(255, 255, 255, 0.18);
+}
+
 html {
   background-color: var(--color-page);
   color: var(--color-txt-primary);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   scroll-behavior: smooth;
+}
+
+/* Theme change animates so the toggle feels like a transition, not a hard cut.
+   Scoped to color properties only — never `all`, which would drag layout and
+   the scroll-reveal transform into the fade. */
+html,
+html *:not(.reveal) {
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease;
 }
 
 /* Scroll-entry animation, CSS only.
