@@ -57,7 +57,7 @@ const visibleProjects = computed(() =>
     <BaseSection class="border-hairline border-t py-16">
       <p class="text-txt-secondary max-w-2xl leading-relaxed">
         Want detail I can't put on a public page, architecture decisions (totally my decisions), how
-        a pipeline was wired (totally not my tech-lead's direction), what broke on show day(okay
+        a pipeline was wired (totally not my tech-lead's direction), what broke on show day (okay
         that would be actually me).
       </p>
       <NuxtLink

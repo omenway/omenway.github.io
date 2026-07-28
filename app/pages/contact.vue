@@ -23,7 +23,7 @@ const channels = [
       </h1>
       <p class="text-txt-secondary mt-5 max-w-xl text-lg leading-relaxed">
         Open to frontend roles and to talking about realtime graphics, broadcast tooling, or
-        anything front-end !
+        anything front-end!
       </p>
 
       <ul class="mt-12 flex flex-col">

@@ -18,7 +18,7 @@ const compactEntries = workHistory.filter((entry) => entry.compact);
       <h1
         class="font-display max-w-3xl text-4xl leading-[1.1] font-semibold tracking-tight sm:text-5xl"
       >
-        I front-end stuff, went from live-production to real-time graphics cuz....why not?.
+        I front-end stuff, went from live-production to real-time graphics cuz....why not ?
       </h1>
 
       <div class="mt-10 grid gap-12 lg:grid-cols-2 lg:gap-16">
@@ -46,7 +46,7 @@ const compactEntries = workHistory.filter((entry) => entry.compact);
           </p>
           <p>
             I'm a huge gaming geek, esports enthusiast, and a lifelong fan of interactive
-            experiences, i also have a soft spot for GPU Programming and real-time graphics, and I
+            experiences, I also have a soft spot for GPU programming and real-time graphics, and I
             love to explore the intersection of art and technology in my work.
           </p>
         </div>

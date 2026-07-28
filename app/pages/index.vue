@@ -19,17 +19,15 @@ useSeo({
           {{ site.location }}
         </p>
 
-        <h1
-          class="font-display text-4xl leading-[1.05] font-semibold tracking-tight sm:text-6xl"
-        >
+        <h1 class="font-display text-4xl leading-[1.05] font-semibold tracking-tight sm:text-6xl">
           I build interfaces that hold up
           <span class="text-accent">live</span>.
         </h1>
 
         <p class="text-txt-secondary max-w-lg text-lg leading-relaxed">
-          Frontend developer working across realtime broadcast graphics and
-          production web applications — overlays that render in front of a live
-          audience, and platforms that take money on event day.
+          Frontend developer working across realtime broadcast graphics and production web
+          applications, overlays that render in front of a live audience, platforms that accompany
+          the audience on event day.
         </p>
 
         <div class="flex flex-wrap gap-3 pt-2">
@@ -62,17 +60,13 @@ useSeo({
     </section>
 
     <BaseSection eyebrow="About" class="py-16">
-      <h2
-        class="font-display max-w-3xl text-3xl leading-tight font-semibold sm:text-4xl"
-      >
-        Most of my work has one thing in common: it runs while people are
-        watching.
+      <h2 class="font-display max-w-3xl text-3xl leading-tight font-semibold sm:text-4xl">
+        Most of my work has one thing in common: it runs while people are watching.
       </h2>
       <p class="text-txt-secondary mt-6 max-w-2xl leading-relaxed">
-        Broadcast overlays fail in public, and event platforms fail on the one
-        day they matter. That shapes how I build — I care about what happens
-        when the feed drops, the request retries, or the data arrives malformed
-        halfway through a show.
+        Broadcast overlays fail in public, and event platforms fail on the one day they matter. That
+        shapes how I build, I care about what happens when the feed drops, the request retries, or
+        the data arrives malformed halfway through a show.
       </p>
     </BaseSection>
 
@@ -99,11 +93,7 @@ useSeo({
 
     <BaseSection eyebrow="Selected work" class="py-16">
       <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-        <ProjectCard
-          v-for="project in featuredProjects"
-          :key="project.slug"
-          :project="project"
-        />
+        <ProjectCard v-for="project in featuredProjects" :key="project.slug" :project="project" />
       </div>
 
       <NuxtLink
