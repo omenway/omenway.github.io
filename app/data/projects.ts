@@ -108,7 +108,7 @@ export const projects: Project[] = [
         kicker: "On-ground Event Companion · Realtime",
         categories: ["web-platform"],
         description:
-            "Companion web app for on-ground event queues and activations. Players check in by QR scan, join game queues from their phone, and compete on a live leaderboard driven over WebSockets. Unity WebGL minigames are embedded directly in the Vue shell, and the venue's big-screen queue and leaderboard boards run as separate broadcast pages fed by the same socket stream.",
+            "FWZ's go-to on-ground companion for four years of live events, retired in 2026. Players checked in by QR scan, joined game queues from their phone, and competed on a live leaderboard driven over WebSockets. Unity WebGL minigames were embedded directly in the Vue shell, and the venue's big-screen queue and leaderboard boards ran as separate broadcast pages fed by the same socket stream.",
         systemFocus:
             "Keeping player state, venue screens and game sessions in sync in realtime across phones and stage displays.",
         stack: [
@@ -122,8 +122,16 @@ export const projects: Project[] = [
             "Axios",
             "Unity WebGL",
         ],
-        link: null,
-        image: null,
+        link: {
+            href: "https://www.linkedin.com/posts/fwz_menas-first-fighting-games-festival-and-activity-7470393645016293376-eSdI",
+            label: "Event recap",
+        },
+        image: {
+            src: "/images/projects/arena.webp",
+            width: 900,
+            height: 1125,
+            alt: "Key art for Qabda, the FWZ fighting-games tournament brand the Arena companion app served",
+        },
         featured: false,
     },
     {

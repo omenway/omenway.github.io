@@ -17,6 +17,17 @@ const props = withDefaults(
 const isLowResolution = computed(
   () => !!props.project.image && props.project.image.width < 1000,
 );
+
+/**
+ * Arena's asset is a portrait poster; every other image is landscape. Left at
+ * w-full it would tower over its row, so a portrait image is height-capped and
+ * centred to read as a framed poster rather than a broken layout.
+ */
+const isPortrait = computed(
+  () =>
+    !!props.project.image &&
+    props.project.image.height > props.project.image.width,
+);
 </script>
 
 <template>
@@ -66,7 +77,10 @@ const isLowResolution = computed(
       </p>
     </div>
 
-    <div v-if="project.image" :class="isLowResolution ? 'lg:px-12' : ''">
+    <div
+      v-if="project.image"
+      :class="[isLowResolution ? 'lg:px-12' : '', isPortrait ? 'flex justify-center' : '']"
+    >
       <img
         :src="project.image.src"
         :alt="project.image.alt"
@@ -74,7 +88,8 @@ const isLowResolution = computed(
         :height="project.image.height"
         loading="lazy"
         decoding="async"
-        class="border-hairline bg-page w-full rounded-xl border object-cover shadow-sm"
+        class="border-hairline bg-page rounded-xl border object-cover shadow-sm"
+        :class="isPortrait ? 'max-h-[520px] w-auto' : 'w-full'"
       />
     </div>
 

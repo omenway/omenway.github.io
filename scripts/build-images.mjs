@@ -34,6 +34,8 @@ const photos = [
     { name: "projects/valorant-hud", width: 1200, height: 675 },
     { name: "projects/lol-hud", width: 1200, height: 675 },
     { name: "projects/ess", width: 1200, height: 800 },
+    // Portrait poster (source is 1080x1350); keep the aspect ratio, do not crop.
+    { name: "projects/arena", width: 900, height: 1125 },
     // Native resolution of the only sources that exist. Never upscaled.
     { name: "projects/virtual-restaurant", width: 480, height: 270 },
     { name: "projects/red-bull-arcade", width: 480, height: 270 },
