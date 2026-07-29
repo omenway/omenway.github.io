@@ -10,9 +10,7 @@ const year = new Date().getFullYear();
       class="mx-auto flex max-w-6xl flex-col gap-8 px-6 py-12 sm:flex-row sm:items-start sm:justify-between"
     >
       <div>
-        <p
-          class="text-txt-muted font-mono text-xs tracking-[0.14em] uppercase"
-        >
+        <p class="text-txt-muted font-mono text-xs tracking-[0.14em] uppercase">
           {{ site.fullName }}
         </p>
         <a
@@ -23,7 +21,7 @@ const year = new Date().getFullYear();
         </a>
       </div>
 
-      <ul class="flex gap-6 text-sm sm:flex-col sm:gap-2 sm:text-right">
+      <ul class="flex gap-6 text-sm sm:flex-col sm:gap-2 sm:text-left">
         <li>
           <a
             :href="site.links.linkedin"

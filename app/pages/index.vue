@@ -109,7 +109,7 @@ useSeo({
       </NuxtLink>
     </BaseSection>
 
-    <BaseSection eyebrow="Tech" class="py-16">
+    <BaseSection eyebrow="Tech">
       <ul class="flex flex-wrap gap-2">
         <li v-for="item in site.tech" :key="item">
           <BasePill :label="item" />
