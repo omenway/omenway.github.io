@@ -13,7 +13,7 @@ const { theme, toggle } = useTheme();
     >
       <NuxtLink
         to="/"
-        class="font-display text-txt-primary shrink-0 text-sm font-semibold tracking-tight whitespace-nowrap sm:text-base"
+        class="font-display text-txt-primary flex min-h-11 shrink-0 items-center text-sm font-semibold tracking-tight whitespace-nowrap sm:text-base"
       >
         {{ site.name }}
       </NuxtLink>
@@ -24,7 +24,7 @@ const { theme, toggle } = useTheme();
             <li v-for="item in site.nav" :key="item.to">
               <NuxtLink
                 :to="item.to"
-                class="text-txt-secondary hover:text-txt-primary rounded-full px-2 py-2 text-[13px] transition-colors sm:px-3 sm:text-sm"
+                class="text-txt-secondary hover:text-txt-primary flex min-h-11 items-center rounded-full px-2 text-[13px] transition-colors sm:px-3 sm:text-sm"
                 active-class="text-txt-primary"
               >
                 {{ item.label }}
@@ -35,7 +35,7 @@ const { theme, toggle } = useTheme();
 
         <button
           type="button"
-          class="text-txt-secondary hover:text-txt-primary hover:border-hairline-strong border-hairline ms-0.5 flex size-8 shrink-0 items-center justify-center rounded-full border transition-colors sm:ms-1 sm:size-9"
+          class="text-txt-secondary hover:text-txt-primary hover:border-hairline-strong border-hairline ms-0.5 flex size-11 shrink-0 items-center justify-center rounded-full border transition-colors sm:ms-1 sm:size-9"
           :aria-label="theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'"
           :aria-pressed="theme === 'dark'"
           @click="toggle"
