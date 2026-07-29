@@ -100,13 +100,15 @@ useSeo({
         <ProjectCard v-for="project in featuredProjects" :key="project.slug" :project="project" />
       </div>
 
-      <NuxtLink
-        to="/projects"
-        class="text-txt-primary hover:text-accent mt-10 inline-flex items-center gap-1 font-medium transition-colors"
-      >
-        All projects
-        <span aria-hidden="true">→</span>
-      </NuxtLink>
+      <div class="mt-10 flex justify-end">
+        <NuxtLink
+          to="/projects"
+          class="text-txt-primary hover:text-accent inline-flex items-center gap-1 font-medium transition-colors"
+        >
+          All projects
+          <span aria-hidden="true">→</span>
+        </NuxtLink>
+      </div>
     </BaseSection>
 
     <BaseSection eyebrow="Tech">
