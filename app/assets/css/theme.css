@@ -12,7 +12,10 @@
 
   --color-txt-primary: #141414;
   --color-txt-secondary: #5c5850;
-  --color-txt-muted: #8a847a;
+  /* 4.78:1 on --color-page. #8a847a read nicer but measured 3.41:1, failing
+     WCAG AA for normal text — and this token carries every section eyebrow,
+     card year and footer meta line on the site. */
+  --color-txt-muted: #726c62;
 
   --color-accent: #c2410c;
   --color-accent-soft: #fdf1ea;
