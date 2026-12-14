@@ -1,11 +1,11 @@
 <script setup lang="ts">
-import { featuredProjects } from "~/data/projects";
+import { highlights } from "~/data/highlights";
 import { site } from "~/data/site";
 
 useSeo({
   title: `${site.name} — ${site.role}`,
   description:
-    "Frontend developer building realtime broadcast graphics and production web applications for live esports events.",
+    "Live broadcast and event production based in Giza, Egypt: producing, screen direction and vision mixing, observing and replay, and the graphics and automation behind the show.",
 });
 </script>
 
@@ -20,14 +20,20 @@ useSeo({
         </p>
 
         <h1 class="font-display text-4xl leading-[1.05] font-semibold tracking-tight sm:text-6xl">
-          I build interfaces that hold up
-          <span class="text-accent">live</span>.
+          I build and run
+          <span class="text-accent">live</span> shows.
         </h1>
 
+        <p class="text-txt-secondary font-mono text-xs leading-relaxed">
+          {{ site.disciplines }}
+        </p>
+
         <p class="text-txt-secondary max-w-lg text-lg leading-relaxed">
-          Frontend developer working across realtime broadcast graphics and production web
-          applications, overlays that render in front of a live audience, platforms that accompany
-          the audience on event day.
+          Live broadcast and event production based in Giza, Egypt, with credits across MPL MENA,
+          VCL MENA, Red Bull and Samsung events, from esports broadcasts and opening ceremonies,
+          including ESS 25 with 10,000+ attendees, to a 1,000-person Grand Finals watch party. I
+          also build and operate the vMix shows, data-driven graphics and player-cam automation
+          behind them.
         </p>
 
         <div class="flex flex-wrap gap-3 pt-2">
@@ -38,12 +44,13 @@ useSeo({
             View work
             <span aria-hidden="true">→</span>
           </NuxtLink>
-          <NuxtLink
-            to="/about"
+          <a
+            :href="site.cvPath"
+            download
             class="border-hairline hover:border-hairline-strong inline-flex items-center rounded-full border px-5 py-2.5 text-sm font-medium transition-colors"
           >
-            About me
-          </NuxtLink>
+            Download CV
+          </a>
         </div>
       </div>
 
@@ -59,14 +66,27 @@ useSeo({
       </div>
     </section>
 
+    <BaseSection eyebrow="Highlights" class="pb-16">
+      <ProjectHighlightRoll :highlights="highlights">
+        <NuxtLink
+          to="/projects"
+          class="text-txt-primary hover:text-accent inline-flex items-center gap-1 font-medium transition-colors"
+        >
+          All work
+          <span aria-hidden="true">→</span>
+        </NuxtLink>
+      </ProjectHighlightRoll>
+    </BaseSection>
+
     <BaseSection eyebrow="About" class="py-16">
       <h2 class="font-display max-w-3xl text-3xl leading-tight font-semibold sm:text-4xl">
-        Most of my work has one thing in common: it runs while people are watching.
+        Most of my work happens while people are watching.
       </h2>
       <p class="text-txt-secondary mt-6 max-w-2xl leading-relaxed">
-        Broadcast overlays fail in public, and event platforms fail on the one day they matter. That
-        shapes how I build, I care about what happens when the feed drops, the request retries, or
-        the data arrives malformed halfway through a show.
+        From the observer seat, the replay machine, the FOH desk, or the producer's chair. Because
+        I've worked most seats in the gallery, I also build tools for the people in them: HUDs,
+        data pipelines and automation that keep a show running when the feed drops, the request
+        retries, or the data arrives malformed halfway through a show.
       </p>
     </BaseSection>
 
@@ -95,28 +115,21 @@ useSeo({
       </ul>
     </BaseSection>
 
-    <BaseSection eyebrow="Selected work" class="py-16">
-      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-        <ProjectCard v-for="project in featuredProjects" :key="project.slug" :project="project" />
-      </div>
-
-      <div class="mt-10 flex justify-end">
-        <NuxtLink
-          to="/projects"
-          class="text-txt-primary hover:text-accent inline-flex items-center gap-1 font-medium transition-colors"
+    <BaseSection eyebrow="Skills">
+      <div class="flex flex-col gap-6">
+        <div
+          v-for="group in site.skills"
+          :key="group.label"
+          class="grid gap-3 sm:grid-cols-[8rem_1fr] sm:gap-8"
         >
-          All projects
-          <span aria-hidden="true">→</span>
-        </NuxtLink>
+          <p class="font-display font-semibold sm:pt-1">{{ group.label }}</p>
+          <ul class="flex flex-wrap gap-2">
+            <li v-for="item in group.items" :key="item">
+              <BasePill :label="item" />
+            </li>
+          </ul>
+        </div>
       </div>
-    </BaseSection>
-
-    <BaseSection eyebrow="Tech">
-      <ul class="flex flex-wrap gap-2">
-        <li v-for="item in site.tech" :key="item">
-          <BasePill :label="item" />
-        </li>
-      </ul>
     </BaseSection>
   </div>
 </template>

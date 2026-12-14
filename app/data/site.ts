@@ -1,10 +1,14 @@
 export const site = {
     name: "Marwan Shbeeb",
-    fullName: "Marwan Ahmed Shbeeb",
-    role: "Frontend Developer",
+    fullName: "Marwan Ahmed Mohamed Shbeeb",
+    role: "Live Broadcast & Event Production",
+    disciplines:
+        "Producing · Screen Direction & Vision Mixing · Observing & Replay · Graphics & Technical Operations",
     tagline: "Realtime broadcast graphics and production web applications.",
     location: "Giza, Egypt",
     email: "amarawan56@gmail.com",
+    /** Served from public/cv/. The PDF itself is supplied by hand, not built. */
+    cvPath: "/cv/Marwan_Ahmed_Shbeeb.pdf",
     /**
      * Absolute origin. Social scrapers (LinkedIn, WhatsApp, Slack) will not
      * resolve a relative og:image, so the full URL has to be built from this.
@@ -15,21 +19,35 @@ export const site = {
         github: "https://github.com/omenway",
     },
     nav: [
-        { to: "/projects", label: "Projects" },
+        { to: "/projects", label: "Work" },
         { to: "/about", label: "About" },
         { to: "/contact", label: "Contact" },
     ],
-    tech: [
-        "TypeScript",
-        "Vue 3",
-        "Nuxt",
-        "Pinia",
-        "Tailwind CSS",
-        "GSAP",
-        "Three.js",
-        "Socket.IO",
-        "CasparCG",
-        "NDI / SDI",
+    skills: [
+        {
+            label: "Broadcast",
+            items: [
+                "vMix (show builds, replay, scripting, API)",
+                "Blackmagic ATEM",
+                "DeckLink",
+                "NDI",
+                "SRT",
+                "CasparCG",
+                "Caster comms",
+            ],
+        },
+        {
+            label: "Development",
+            items: [
+                "TypeScript",
+                "Vue 3",
+                "Nuxt",
+                "GSAP",
+                "Three.js",
+                "Socket.IO",
+                "HTML/CSS broadcast graphics",
+            ],
+        },
     ],
     /**
      * `height` is the rendered height in px, set per logo rather than shared.

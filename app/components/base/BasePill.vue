@@ -15,7 +15,7 @@ withDefaults(
     :is="interactive ? 'button' : 'span'"
     :type="interactive ? 'button' : undefined"
     :aria-pressed="interactive ? active : undefined"
-    class="inline-flex items-center rounded-full border px-3 py-1 font-mono text-xs whitespace-nowrap transition-colors"
+    class="inline-flex items-center rounded-full border px-3 py-1 font-mono text-xs transition-colors"
     :class="[
       active
         ? 'border-accent bg-accent-soft text-accent'

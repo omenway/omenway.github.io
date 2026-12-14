@@ -3,7 +3,7 @@ import { site } from "~/data/site";
 
 useSeo({
   title: `Contact — ${site.name}`,
-  description: `Get in touch with ${site.fullName} — open to frontend roles and realtime graphics work.`,
+  description: `Get in touch with ${site.fullName}: live broadcast and event production, based in Giza and open to relocation.`,
 });
 
 const channels = [
@@ -22,9 +22,19 @@ const channels = [
         Get in touch
       </h1>
       <p class="text-txt-secondary mt-5 max-w-xl text-lg leading-relaxed">
-        Open to frontend roles and to talking about realtime graphics, broadcast tooling, or
-        anything front-end!
+        Open to live broadcast and event production work: producing, screen direction and vision
+        mixing, observing and replay, and graphics and technical operations. Based in Giza, Egypt,
+        and open to relocation.
       </p>
+
+      <a
+        :href="site.cvPath"
+        download
+        class="bg-txt-primary text-surface mt-8 inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
+      >
+        Download CV
+        <span aria-hidden="true">↓</span>
+      </a>
 
       <ul class="mt-12 flex flex-col">
         <li v-for="channel in channels" :key="channel.label" class="border-hairline border-t">

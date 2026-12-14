@@ -37,7 +37,7 @@ withDefaults(
             to="/projects"
             class="border-hairline hover:border-hairline-strong inline-flex items-center rounded-full border px-5 py-2.5 text-sm font-medium transition-colors"
           >
-            View projects
+            View work
           </NuxtLink>
         </div>
       </div>

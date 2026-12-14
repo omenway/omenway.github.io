@@ -2,11 +2,27 @@ import type { WorkHistoryEntry } from "#shared/types/project";
 
 export const workHistory: WorkHistoryEntry[] = [
     {
+        role: "Broadcast Technical, Replay & Graphics Operator",
+        company: "Freelance",
+        period: "Oct 2026 — Present",
+        summary:
+            "Configure and operate vMix shows, replay, game data and live graphics for Valorant and League of Legends streams; manage feeds and caster comms, and troubleshoot DeckLink, NDI, SRT and sync issues on air.",
+        compact: false,
+    },
+    {
+        role: "Associate Producer, MPL MENA Season 10",
+        company: "HERO Productions (VSPO)",
+        period: "Aug 2026 — Oct 2026",
+        summary:
+            "Turned season storylines into broadcast content with the producers, and owned and ran the Grand Finals watch party.",
+        compact: false,
+    },
+    {
         role: "Software Developer",
         company: "FWZ",
-        period: "Nov 2025 — Present",
+        period: "Nov 2025 — Oct 2026",
         summary:
-            "Build realtime graphics and broadcast-support software used in live production, alongside frontend features and interactive workflows on the company's web platforms.",
+            "Built realtime broadcast graphics and API-connected tools, and fixed data and feed issues during live shows.",
         compact: false,
     },
     {
@@ -14,31 +30,14 @@ export const workHistory: WorkHistoryEntry[] = [
         company: "FWZ",
         period: "May 2025 — Nov 2025",
         summary:
-            "Directed in-game broadcast coverage on live esports productions, working to run-of-show with the production team and reading match flow to anticipate key moments.",
+            "Ran the main in-game coverage and the FOH screens, working to the producer and run of show.",
         compact: false,
     },
     {
-        role: "Software Testing Intern",
-        company: "Qestit",
-        period: "Jul 2022 — Oct 2022",
-        summary:
-            "Wrote and executed test cases from user stories, ran manual testing through Jira workflows, and documented and tracked defects.",
-        compact: false,
-    },
-    {
-        role: "Copywriter",
-        company: "FWZ",
-        period: "Feb 2025 — May 2025",
-        summary:
-            "Planned social content calendars and developed creative concepts for shows and competitions.",
-        compact: true,
-    },
-    {
-        role: "Copywriter",
+        role: "Esports Content Writer",
         company: "Philogamia",
         period: "Jul 2018 — Oct 2022",
-        summary:
-            "Planned monthly social content and wrote scripts for weekly video output.",
+        summary: "News and weekly video scripts, ~25k weekly reach.",
         compact: true,
     },
 ];

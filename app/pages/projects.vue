@@ -1,57 +1,48 @@
 <script setup lang="ts">
-import type { Category } from "#shared/types/project";
-import { categoryFilters, projects } from "~/data/projects";
+import { projectsByDiscipline } from "~/data/projects";
 import { site } from "~/data/site";
 
 useSeo({
-  title: `Projects — ${site.name}`,
+  title: `Work — ${site.name}`,
   description:
-    "Selected work across broadcast graphics, realtime web platforms and interactive installations.",
+    "Live broadcast and event production credits grouped by discipline: screen direction, observing and replay, producing, graphics and technical operations, creative and software.",
 });
-
-/**
- * Local component state. There is no cross-component consumer of the active
- * filter, so a store would add indirection without adding anything.
- */
-const activeFilter = ref<Category | "all">("all");
-
-const visibleProjects = computed(() =>
-  activeFilter.value === "all"
-    ? projects
-    : projects.filter((project) => project.categories.includes(activeFilter.value as Category)),
-);
 </script>
 
 <template>
   <div class="mx-auto max-w-6xl px-6">
     <section class="py-16 lg:py-24">
       <h1 class="font-display text-4xl leading-tight font-semibold tracking-tight sm:text-6xl">
-        Projects
+        Work
       </h1>
       <p class="text-txt-secondary mt-5 max-w-2xl text-lg leading-relaxed">
-        Selected work across broadcast graphics, realtime web platforms and interactive
-        installations.
+        Credits across live broadcast and event production, grouped by the seat I worked, with the
+        software I've built along the way at the end.
       </p>
-
-      <div class="mt-10 flex flex-wrap gap-2" role="group" aria-label="Filter projects">
-        <BasePill
-          v-for="filter in categoryFilters"
-          :key="filter.value"
-          :label="filter.label"
-          interactive
-          :active="activeFilter === filter.value"
-          @click="activeFilter = filter.value"
-        />
-      </div>
     </section>
 
     <div class="flex flex-col gap-24 pb-16">
-      <ProjectRow
-        v-for="(project, index) in visibleProjects"
-        :key="project.slug"
-        :project="project"
-        :reversed="index % 2 === 1"
-      />
+      <BaseSection
+        v-for="group in projectsByDiscipline"
+        :id="group.value"
+        :key="group.value"
+        class="scroll-mt-20"
+      >
+        <h2
+          class="font-display border-hairline mb-12 border-b pb-4 text-xl font-semibold tracking-tight sm:text-2xl"
+        >
+          {{ group.label }}
+        </h2>
+
+        <div class="flex flex-col gap-24">
+          <ProjectRow
+            v-for="(project, index) in group.projects"
+            :key="project.slug"
+            :project="project"
+            :reversed="index % 2 === 1"
+          />
+        </div>
+      </BaseSection>
     </div>
 
     <BaseSection class="border-hairline border-t py-16">
