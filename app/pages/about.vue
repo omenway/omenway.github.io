@@ -5,7 +5,7 @@ import { workHistory } from "~/data/work-history";
 useSeo({
   title: `About — ${site.name}`,
   description:
-    "Frontend developer with a background in live esports broadcast production, now building the software he used to operate.",
+    "Live broadcast and event production: producing, screen direction, observing and replay, and the graphics and automation behind the show.",
 });
 
 const fullEntries = workHistory.filter((entry) => !entry.compact);
@@ -18,21 +18,23 @@ const compactEntries = workHistory.filter((entry) => entry.compact);
       <h1
         class="font-display max-w-3xl text-4xl leading-[1.1] font-semibold tracking-tight sm:text-5xl"
       >
-        I front-end stuff, went from live-production to real-time graphics cuz....why not ?
+        From the observer seat to the producer's chair.
       </h1>
 
       <div class="mt-10 grid gap-12 lg:grid-cols-2 lg:gap-16">
         <div class="text-txt-secondary flex flex-col gap-5 leading-relaxed">
           <p>
             I started at FWZ on the production side, first as an observer, then as Screen Director,
-            calling what the audience sees during live esports broadcasts. That meant a year of
-            watching software fail in the least forgiving environment there is: in front of a crowd,
-            with no way to roll back.
+            running the main in-game coverage and the FOH screens to the producer and run of show.
+            Since then I've cut live replays for VCL MENA, directed and vision-mixed the opening
+            ceremonies at Red Bull Home Ground and ESS 25 (10,000+ attendees), and worked as
+            associate producer on MPL MENA Season 10 with HERO Productions, including a 1,000-person
+            Grand Finals watch party.
           </p>
           <p>
-            I now build that software. Realtime HUDs and broadcast overlays that render live game
-            state on stage screens, and production web applications (with a little bit of broadcast
-            hardware APIs) that have to work on the single day thousands of people use them.
+            Alongside the production work I build the tools behind it: vMix show builds, live HUDs
+            and data-driven graphics, and the player-cam automation that links the observer to a
+            Blackmagic ATEM.
           </p>
           <p>
             The through-line is failure modes. Having operated the systems before writing them, I

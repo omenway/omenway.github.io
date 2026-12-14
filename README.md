@@ -12,6 +12,7 @@ npm run generate   # static build into .output/public (runs fix-404 afterwards)
 npm run preview    # serve the static build
 npm run typecheck  # vue-tsc
 node scripts/build-images.mjs   # rebuild public/images from raw/
+node scripts/build-clips.mjs    # rebuild the homepage highlight clips from raw/clips/ (needs ffmpeg)
 ```
 
 ## Images
@@ -32,13 +33,34 @@ after adding or replacing a file, then commit `public/images/` and `public/og.pn
 
 All sources are currently present — no placeholders in the build.
 
+## Highlight clips
+
+The homepage roll has three cards, one per role, each with short silent clips of
+that work. One clip plays at a time: a card plays its clips in order, then hands
+over to the next card on screen. Sources live in
+`raw/clips/<name>.mp4` (git-ignored). `node scripts/build-clips.mjs` cuts each one
+to the in-point and length listed in the script and writes:
+
+- `public/video/highlights/<name>.mp4` — 960x540, 30 fps, H.264, no audio
+- `public/images/highlights/<name>.webp` — the first frame, used as the poster
+
+Each clip runs as long as its skill takes to read rather than a fixed length. The
+six clips total about 2.3 MB. A card's clips only download when its turn comes,
+only play while it is on screen, and stay still posters for visitors who prefer
+reduced motion. These are the one exception to keeping video out of the repo (see
+`MEDIA_TODO.md`): a YouTube embed cannot play silently without its player chrome.
+
 ## Content
 
 All copy lives in typed data files, not in templates:
 
-- `app/data/projects.ts` — the seven projects
+- `app/data/projects.ts` — work credits and projects, grouped by discipline
 - `app/data/work-history.ts` — employment entries
-- `app/data/site.ts` — name, contact details, nav, tech list
+- `app/data/site.ts` — name, contact details, nav, skills, CV path
+- `app/data/highlights.ts` — the homepage highlight roll: cards, and the skill, event and project per clip
+
+Media slots that have no asset yet render as labelled placeholders. `MEDIA_TODO.md`
+lists each one and the exact value to fill in.
 
 ## Deployment
 

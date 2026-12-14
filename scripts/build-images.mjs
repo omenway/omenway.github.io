@@ -39,6 +39,13 @@ const photos = [
     // Native resolution of the only sources that exist. Never upscaled.
     { name: "projects/virtual-restaurant", width: 480, height: 270 },
     { name: "projects/red-bull-arcade", width: 480, height: 270 },
+    // Work media. The 800px-wide sources are kept at native size, never upscaled.
+    { name: "work/watch-party-crowd", width: 800, height: 450 },
+    { name: "work/watch-party-cheer", width: 800, height: 450 },
+    { name: "work/watch-party-interview", width: 800, height: 450 },
+    { name: "work/venue-ess25", width: 800, height: 533 },
+    { name: "work/venue-redbull-home-ground", width: 800, height: 533 },
+    { name: "work/mpl-s10-broadcast", width: 1200, height: 666 },
     { name: "portrait", width: 1200, height: 800 },
     { name: "about", width: 1200, height: 800 },
 ];
@@ -118,10 +125,10 @@ const og = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" hei
   <text x="80" y="270" font-family="Inter Tight, Inter, sans-serif" font-size="82"
         font-weight="600" fill="#141414">Marwan Shbeeb</text>
   <text x="80" y="345" font-family="Inter, sans-serif" font-size="36" fill="#5c5850">
-    Frontend Developer
+    Live Broadcast &amp; Event Production
   </text>
   <text x="80" y="420" font-family="Inter, sans-serif" font-size="30" fill="#8a847a">
-    Realtime broadcast graphics and production web applications
+    Producing · Screen direction · Observing &amp; replay · Graphics
   </text>
   <text x="80" y="545" font-family="monospace" font-size="24" fill="#c2410c"
         letter-spacing="3">GIZA, EGYPT</text>
