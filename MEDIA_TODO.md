@@ -1,11 +1,7 @@
 # Media to supply
 
-Every card's media is filled in. What is left:
-
-## 1. CV PDF (not media, but needed before deploy)
-
-- Copy it to `public/cv/Marwan_Ahmed_Shbeeb.pdf`. Both "Download CV" buttons link
-  there and return a 404 until it exists.
+Every card's media is filled in, and the CV is in place. To update the CV,
+overwrite `public/cv/Marwan_Ahmed_Shbeeb.pdf`: both "Download CV" buttons link there.
 
 ## Adding or replacing media later
 
