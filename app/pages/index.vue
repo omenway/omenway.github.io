@@ -30,7 +30,7 @@ useSeo({
 
         <p class="text-txt-secondary max-w-lg text-lg leading-relaxed">
           Live broadcast and event production based in Giza, Egypt, with credits across MPL MENA,
-          VCL MENA, Red Bull and Samsung events, from esports broadcasts and opening ceremonies,
+          Road to VCL, Red Bull and Samsung events, from esports broadcasts and opening ceremonies,
           including ESS 25 with 10,000+ attendees, to a 1,000-person Grand Finals watch party. I
           also build and operate the vMix shows, data-driven graphics and player-cam automation
           behind them.

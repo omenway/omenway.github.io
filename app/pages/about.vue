@@ -26,7 +26,7 @@ const compactEntries = workHistory.filter((entry) => entry.compact);
           <p>
             I started at FWZ on the production side, first as an observer, then as Screen Director,
             running the main in-game coverage and the FOH screens to the producer and run of show.
-            Since then I've cut live replays for VCL MENA, directed and vision-mixed the opening
+            Since then I've cut live replays for Road to VCL, directed and vision-mixed the opening
             ceremonies at Red Bull Home Ground and ESS 25 (10,000+ attendees), and worked as
             associate producer on MPL MENA Season 10 with HERO Productions, including a 1,000-person
             Grand Finals watch party.
@@ -39,8 +39,8 @@ const compactEntries = workHistory.filter((entry) => entry.compact);
           <p>
             The through-line is failure modes. Having operated the systems before writing them, I
             tend to reach for the question most people leave until code review: what does this do
-            when the feed drops, the request retries, or the payload arrives half-formed? Trust me,
-            it happens. ALOT. more than you think.
+            when the feed drops, the request retries, or the payload arrives half-formed? On a live
+            show, it happens more often than you'd think.
           </p>
           <p>
             I hold a BSc in Computer Science from the Faculty of Computers and Artificial
@@ -48,8 +48,8 @@ const compactEntries = workHistory.filter((entry) => entry.compact);
           </p>
           <p>
             I'm a huge gaming geek, esports enthusiast, and a lifelong fan of interactive
-            experiences, I also have a soft spot for GPU programming and real-time graphics, and I
-            love to explore the intersection of art and technology in my work.
+            experiences. I also have a soft spot for real-time graphics, and I love to explore the
+            intersection of art and technology in my work.
           </p>
         </div>
 

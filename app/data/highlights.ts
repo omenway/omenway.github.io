@@ -19,7 +19,7 @@ const authored: Highlight[] = [
             },
             {
                 name: "watch-party",
-                skill: "Producer",
+                skill: "Event producer",
                 event: "MPL MENA S10 Grand Finals watch party",
                 projectSlug: "mpl-mena-s10-watch-party",
             },
@@ -47,7 +47,7 @@ const authored: Highlight[] = [
         clips: [
             {
                 name: "ess-opening",
-                skill: "Opening ceremony",
+                skill: "Opening ceremony, 10,000+ attendees",
                 event: "ESS 25",
                 projectSlug: "venue-screens-opening-ceremonies",
             },

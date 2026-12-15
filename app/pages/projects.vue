@@ -47,9 +47,8 @@ useSeo({
 
     <BaseSection class="border-hairline border-t py-16">
       <p class="text-txt-secondary max-w-2xl leading-relaxed">
-        Want detail I can't put on a public page, architecture decisions (totally my decisions), how
-        a pipeline was wired (totally not my tech-lead's direction), what broke on show day (okay
-        that would be actually me).
+        Want the detail I can't put on a public page? The architecture decisions, how a pipeline was
+        wired, and what broke on show day.
       </p>
       <NuxtLink
         to="/contact"

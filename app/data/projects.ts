@@ -69,7 +69,7 @@ export const projects: Project[] = [
     {
         slug: "vcl-mena-live-replay",
         title: "Live Replay",
-        kicker: "VCL MENA Tier 1 & 2",
+        kicker: "Road to VCL",
         discipline: "observing-replay",
         role: "Replay operator.",
         description:
@@ -97,7 +97,7 @@ export const projects: Project[] = [
     {
         slug: "head-observer",
         title: "Head Observer",
-        kicker: "Road to VCL · Samsung Odyssey WarPros · Road to Arabian League",
+        kicker: "ESS 25 · Road to VCL · Samsung Odyssey WarPros · Road to Arabian League",
         discipline: "observing-replay",
         role: "Head observer (Valorant, League of Legends).",
         description:
@@ -267,7 +267,7 @@ export const projects: Project[] = [
         systemFocus:
             "Low-latency game state on screen, and graphics that stay stable across a full live show.",
         year: 2025,
-        tags: ["HTML", "CSS", "JavaScript", "GSAP", "Unreal Engine", "CasparCG", "NDI", "SDI"],
+        tags: ["HTML", "CSS", "JavaScript", "GSAP", "CasparCG", "NDI", "SDI"],
         link: {
             href: "https://www.youtube.com/watch?v=ZxQeYySgf-8&t=10420s",
             label: "Watch on air",
@@ -296,7 +296,7 @@ export const projects: Project[] = [
             "Real-time League of Legends HUD and dashboard for live broadcast. Same overlay pipeline as the Valorant HUD, rebuilt around a much denser data model: ten champion builds, per-player gold and KDA, objective and Baron timers, all readable at once. Ran on the main stage screen at ESS25.",
         systemFocus: "Presenting a high-density live data set legibly at stage-screen scale.",
         year: 2025,
-        tags: ["HTML", "CSS", "JavaScript", "GSAP", "Unreal Engine", "CasparCG", "NDI", "SDI"],
+        tags: ["HTML", "CSS", "JavaScript", "GSAP", "CasparCG", "NDI", "SDI"],
         link: {
             href: "https://youtu.be/shughOn_wyk?t=27347",
             label: "Watch on air",
@@ -454,7 +454,6 @@ export const projects: Project[] = [
             "JavaScript",
             "Three.js",
             "GSAP",
-            "Framer Motion",
             "CasparCG",
             "NDI",
             "SDI",
