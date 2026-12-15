@@ -239,7 +239,10 @@ export const projects: Project[] = [
         systemFocus: null,
         year: null,
         tags: ["Blackmagic ATEM", "Automation", "Observer integration"],
-        link: null,
+        link: {
+            href: "/projects/player-cam-automation",
+            label: "Read the case study",
+        },
         media: [
             {
                 kind: "youtube",

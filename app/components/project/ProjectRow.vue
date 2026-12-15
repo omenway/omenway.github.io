@@ -11,6 +11,7 @@ const props = withDefaults(
 
 const leadMedia = computed(() => props.project.media[0] ?? null);
 const extraMedia = computed(() => props.project.media.slice(1));
+const linkIsInternal = computed(() => props.project.link?.href.startsWith("/") ?? false);
 </script>
 
 <template>
@@ -73,16 +74,17 @@ const extraMedia = computed(() => props.project.media.slice(1));
         {{ project.systemFocus }}
       </p>
 
-      <a
+      <!-- A site path (a case study) stays in the tab; anything else opens a new one. -->
+      <NuxtLink
         v-if="project.link"
-        :href="project.link.href"
-        target="_blank"
-        rel="noopener noreferrer"
+        :to="project.link.href"
+        :target="linkIsInternal ? undefined : '_blank'"
+        :rel="linkIsInternal ? undefined : 'noopener noreferrer'"
         class="text-txt-primary hover:text-accent inline-flex w-fit items-center gap-1 font-medium transition-colors"
       >
         {{ project.link.label }}
         <span aria-hidden="true">→</span>
-      </a>
+      </NuxtLink>
     </div>
 
     <div v-if="leadMedia" class="flex flex-col gap-3">
